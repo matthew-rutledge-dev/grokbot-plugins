@@ -30,7 +30,7 @@ grok plugin marketplace add https://github.com/matthew-rutledge-dev/grokbot-plug
 
 `--trust` is required. Plugins can run skills, hooks, and MCP servers on your machine, so only install from sources you trust. After install, follow each plugin's README for configuration and any post-install steps. Each installer uses their own tokens and endpoints; this marketplace does not provide shared credentials or infrastructure.
 
-List sources and plugins with `grok plugin marketplace list`. Refresh this catalog later with `grok plugin marketplace update matthew-rutledge-dev-plugins`.
+List sources and plugins with `grok plugin marketplace list`. Refresh this catalog later with `grok plugin marketplace update grokbot-plugins`.
 
 ## Plugins
 
